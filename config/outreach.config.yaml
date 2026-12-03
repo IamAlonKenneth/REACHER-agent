@@ -1,0 +1,34 @@
+# Hermes Agent profile config for the REACHER triage agent.
+# Copy to ~/.hermes/profiles/<profile>/config.yaml and edit the paths.
+model:
+  default: deepseek-v4-flash
+  provider: deepseek
+  base_url: https://api.deepseek.com/v1
+_config_version: 54
+agent:
+  max_turns: 150
+  reasoning_effort: medium
+telemetry:
+  shared_metrics:
+    enabled: false
+    send: false
+    offer_version: 2
+terminal:
+  home_mode: profile
+  cwd: /srv/reacher            # <- edit to REACHER_HOME
+skills:
+  write_approval: false
+platform_toolsets:
+  discord:
+    - terminal
+    - clarify
+    - todo
+    - skills
+    - memory
+    - cronjob
+discord:
+  auto_thread: false
+  # Channels where the agent may answer without a mention (comma separated ids).
+  free_response_channels: '<CHANNEL_ID>'
+command_allowlist:
+  - script execution via heredoc

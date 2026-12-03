@@ -1,0 +1,45 @@
+# ---- Secrets and credentials (never commit) ----
+.env
+.env.*
+!.env.example
+credentials.json
+client_secret*.json
+token.json
+*.token
+auth.json
+
+# ---- Local state / databases ----
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+state/
+outbox/
+*.log
+*.jsonl
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# ---- Contact data: real lists are private, only the dummy examples ship ----
+/vault/
+/contacts/
+*.csv.bak
+*.bak
+*.bak.*
+
+# ---- OS / editor noise ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+.env.local

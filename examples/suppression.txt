@@ -1,0 +1,4 @@
+# Addresses and @domains that must never be mailed.
+# One per line; '#' starts a comment. Used by --suppress.
+bounce.test@example.invalid
+@example.invalid
